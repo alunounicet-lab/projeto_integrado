@@ -9,7 +9,7 @@ O **EventSync** é uma aplicação web desenvolvida para divulgar eventos públi
 ## 2. Equipe de Desenvolvimento
 
 - Antonio Edivan da Silva do Nascimento
-- João Elyezio
+- João Eliezyo
 - Weverson de Oliveira Barros
 - Antthony Matthews
 
