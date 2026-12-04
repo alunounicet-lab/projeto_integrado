@@ -3,95 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123b35">
-  <meta name="description" content="Descubra, divulgue e organize eventos em um só lugar.">
-  <title>Conecta Eventos — descubra o que acontece</title>
-  <link rel="preconnect" href="https://unpkg.com">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-  <link rel="stylesheet" href="/styles.css">
-  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script defer src="/app.js"></script>
+  <meta name="theme-color" content="#151314">
+  <meta name="description" content="Descubra eventos e divulgue encontros para sua comunidade.">
+  <title>Encontre seu próximo encontro — Pista &amp; Fita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Pular para o conteúdo</a>
   <header class="site-header">
-    <a class="brand" href="/" aria-label="Conecta Eventos, página inicial"><span class="brand-mark" aria-hidden="true">✳</span> conecta<span>eventos</span></a>
-    <nav aria-label="Navegação principal">
-      <a href="#eventos">Explorar eventos</a>
-      <a href="#criar">Organizar evento</a>
-    </nav>
-    <a class="header-cta" href="#criar">+ Criar evento</a>
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Pista e Fita, página inicial"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/></svg></span><span>Pista <span class="mint">&amp;</span> Fita</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="eventos.html">Festas na pista</a>
+      </nav>
+      <a class="header-cta" href="criar-evento.html">Criar festa</a>
+    </div>
   </header>
+  <main id="main" tabindex="-1">
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> SUA CIDADE, EM MOVIMENTO</p>
-        <h1 id="hero-title">Encontre seu<br><span>próximo encontro.</span></h1>
-        <p class="hero-text">Cultura, ideias e pessoas. Descubra eventos que fazem a cidade acontecer ou crie o seu.</p>
-        <a class="primary-button" href="#eventos">Explorar eventos <span aria-hidden="true">↗</span></a>
-        <div class="hero-meta"><span aria-hidden="true">◉</span> Eventos públicos e privados, em um só lugar</div>
+        <p class="eyebrow">// TEMPORADA DE FESTAS • 2026</p>
+        <h1 id="hero-title"><span class="rose">Organize.</span><span class="mint">Convide.</span><span class="gold">Celebre.</span></h1>
+        <p class="hero-text">Cadastre seu evento em minutos e compartilhe uma página com a cara da sua noite — do esquenta na laje ao baile independente.</p>
+        <div class="button-row"><a class="primary-button" href="criar-evento.html">Registrar minha festa</a><a class="secondary-button" href="eventos.html">Explorar eventos</a></div>
+        <p class="hero-meta">— feito para quem bota a pista pra girar.</p>
       </div>
-      <div class="hero-art" aria-label="Ilustração abstrata de pessoas se reunindo em um evento">
-        <div class="art-sun"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="art-card card-top"><span>✦</span><div><strong>Boas ideias</strong><small>merecem encontros.</small></div></div>
-        <div class="art-figure figure-one"><i></i><b></b></div><div class="art-figure figure-two"><i></i><b></b></div><div class="art-figure figure-three"><i></i><b></b></div>
-        <div class="art-card card-bottom"><span class="tiny-pin">⌖</span><div><strong>Bem perto de você</strong><small>Descubra novos lugares</small></div></div>
-        <span class="art-spark spark-one" aria-hidden="true">✳</span><span class="art-spark spark-two" aria-hidden="true">✦</span>
+      <div class="hero-visual"><div class="vinyl-peek" aria-hidden="true"><span></span></div><img class="disco-ball" src="assets/disco-ball.png" alt="Globo espelhado refletindo luzes rosa, menta e dourado" width="1024" height="1024" fetchpriority="high"></div>
+    </section>
+    <div class="ticker" aria-label="Tipos de eventos"><div class="shell"><span>Festas privadas</span><b aria-hidden="true">✳</b><span>Shows independentes</span><b aria-hidden="true">✳</b><span>Aniversários</span><b aria-hidden="true">✳</b><span>After hours</span><b aria-hidden="true">✳</b><span>Lançamentos</span></div></div>
+    <section class="editorial shell" aria-labelledby="story-title">
+      <div class="taped-photo"><img src="assets/party-room.png" alt="Salão intimista de festa com iluminação quente e discos de vinil na parede" width="768" height="960" loading="lazy"><span class="photo-stamp">Feito para<br>reunir</span></div>
+      <div class="editorial-copy">
+        <p class="eyebrow rose">POR QUE EXISTIR</p><h2 id="story-title">Uma carta de amor<br><span class="gold">ao lado B</span> da noite.</h2>
+        <p>O Pista &amp; Fita nasceu para aproximar quem faz a festa de quem quer estar nela. Aqui você registra os detalhes do rolê e tem uma página pronta para compartilhar.</p>
+        <p class="small-copy">Música, cultura e encontros reais: um espaço para as ideias saírem do papel e ganharem a pista.</p>
+        <div class="metric-grid"><div class="metric"><strong class="gold">Seu rolê</strong><span>DO SEU JEITO</span></div><div class="metric"><strong class="mint">Uma página</strong><span>TODOS OS DETALHES</span></div><div class="metric"><strong class="rose">Mais perto</strong><span>DA SUA COMUNIDADE</span></div></div>
       </div>
     </section>
-
-    <section class="content-section" id="eventos" aria-labelledby="events-heading">
-      <div class="section-heading">
-        <div><p class="eyebrow">AGENDA DA COMUNIDADE</p><h2 id="events-heading">Acontece por aqui</h2><p class="section-subtitle">Escolha seu próximo programa.</p></div>
-        <span class="result-count" id="result-count" aria-live="polite">Carregando eventos…</span>
+    <section class="steps-section" id="como-funciona" aria-labelledby="steps-title"><div class="shell">
+      <div class="section-heading"><div><p class="eyebrow mint">COMO FUNCIONA</p><h2 id="steps-title">Três passos. Zero burocracia.</h2></div><p class="section-subtitle">Da primeira ideia à divulgação, organize as informações do seu encontro em um só lugar.</p></div>
+      <div class="path-grid sticky-grid">
+        <article class="info-card sticky-note note-rose"><p class="note-label">01 — A IDEIA</p><h3>Encontre seu ritmo</h3><p>Um show independente, uma festa com amigos ou um encontro cultural. Todo bom rolê começa com uma ideia.</p><a class="text-link" href="sobre.html">Conhecer o projeto</a></article>
+        <article class="info-card sticky-note note-mint"><p class="note-label">02 — REGISTRO</p><h3>Monte a festa</h3><p>Preencha nome, data, descrição e endereço. Marque o local no mapa e deixe tudo pronto para quem vai chegar.</p><a class="text-link" href="criar-evento.html">Registrar evento</a></article>
+        <article class="info-card sticky-note note-gold"><p class="note-label">03 — DIVULGAÇÃO</p><h3>Encha a pista</h3><p>Publique seu evento e compartilhe a página com sua comunidade. O próximo encontro já tem lugar na agenda.</p><a class="text-link" href="eventos.html">Ver festas no ar</a></article>
       </div>
-      <div class="toolbar">
-        <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">Buscar eventos</span><input id="search" type="search" placeholder="Buscar por evento, local ou categoria"></label>
-        <label class="filter-label" for="category-filter">Categoria</label>
-        <select id="category-filter"><option value="">Todas as categorias</option></select>
-      </div>
-      <div id="event-list" class="event-grid" aria-live="polite"><p class="muted">Carregando eventos…</p></div>
-      <div class="map-panel">
-        <div class="map-heading"><div><p class="eyebrow">EXPLORE NO MAPA</p><h3>Eventos pelo mapa</h3></div><p>Selecione um marcador para ver detalhes.</p></div>
-        <div id="map" role="application" aria-label="Mapa interativo de eventos públicos"></div>
-        <p class="map-credit">Mapa © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> · Mapas por Leaflet</p>
+    </div></section>
+    <section class="gallery-section shell" aria-labelledby="gallery-title">
+      <div class="section-heading"><div><p class="eyebrow gold">INSPIRAÇÕES DA PISTA</p><h2 id="gallery-title">Polaroids de quem <span class="rose">faz acontecer.</span></h2></div><span class="badge">Seu próximo rolê começa aqui</span></div>
+      <p class="gallery-caption">Referências para imaginar sua festa. Que história você quer criar?</p>
+      <div class="polaroid-grid">
+        <article class="polaroid"><img src="assets/dancefloor.png" alt="Pista de dança iluminada por globo espelhado em festa noturna" width="480" height="384" loading="lazy"><h3>Baile na laje</h3><p>Música boa. Gente perto.</p></article>
+        <article class="polaroid"><img src="assets/vinyl-dj.png" alt="Mãos segurando disco de vinil com selo rosa em cabine de DJ" width="480" height="384" loading="lazy"><h3>Vinil &amp; Gin</h3><p>O som tem seu próprio ritual.</p></article>
+        <article class="polaroid"><img src="assets/mixtapes.png" alt="Discos de vinil, fitas cassete e flyers retrô espalhados" width="480" height="384" loading="lazy"><h3>Feira Lado B</h3><p>Encontros fora do óbvio.</p></article>
+        <article class="polaroid"><img src="assets/rooftop.png" alt="Amigos celebrando em festa no terraço com luzes neon rosa e dourado" width="480" height="384" loading="lazy"><h3>Neon Rooftop</h3><p>A cidade como cenário.</p></article>
       </div>
     </section>
-
-    <section class="create-section" id="criar" aria-labelledby="create-heading">
-      <div class="create-intro"><p class="eyebrow">TIRE A IDEIA DO PAPEL</p><h2 id="create-heading">Seu evento começa<br><span>aqui.</span></h2><p>Preencha os detalhes, escolha um local no mapa e compartilhe com sua comunidade.</p><div class="create-note"><span aria-hidden="true">✳</span><p><strong>Feito para reunir.</strong><br>Organize os detalhes para que as pessoas certas encontrem seu evento.</p></div></div>
-      <form id="event-form" class="event-form">
-        <div class="form-title"><h3>Novo evento</h3><p>Campos com <span aria-hidden="true">*</span> são obrigatórios.</p></div>
-        <label for="title">Nome do evento <span aria-hidden="true">*</span><input id="title" name="title" required minlength="3" maxlength="120" placeholder="Ex.: Festival de música local"></label>
-        <label for="description">Descrição<textarea id="description" name="description" rows="3" maxlength="2000" placeholder="Conte o que as pessoas vão encontrar…"></textarea></label>
-        <div class="form-row">
-          <label for="date">Data e horário <span aria-hidden="true">*</span><input id="date" name="date" type="datetime-local" required></label>
-          <label for="category">Categoria<select id="category" name="category"><option>Cultura</option><option>Música</option><option>Educação</option><option>Comunidade</option><option>Esportes</option><option>Negócios</option><option>Geral</option></select></label>
-        </div>
-        <div class="form-row">
-          <label for="visibility">Visibilidade<select id="visibility" name="visibility"><option value="public">Público</option><option value="private">Privado (MVP)</option></select></label>
-          <label for="organizerEmail">E-mail do organizador<input id="organizerEmail" name="organizerEmail" type="email" autocomplete="email" placeholder="voce@exemplo.com"></label>
-        </div>
-        <label for="venue">Nome do local<input id="venue" name="venue" maxlength="120" placeholder="Ex.: Centro cultural"></label>
-        <label for="address">Endereço ou referência<input id="address" name="address" maxlength="240" placeholder="Clique no mapa para escolher as coordenadas"></label>
-        <div class="location-instructions"><span aria-hidden="true">⌖</span><p><strong>Marque o local do evento</strong><br>Clique no mapa para definir o ponto. As coordenadas são preenchidas automaticamente.</p></div>
-        <div id="pick-map" aria-label="Mapa para selecionar a localização do evento"></div>
-        <div class="form-row coordinate-row">
-          <label for="lat">Latitude <span aria-hidden="true">*</span><input id="lat" name="lat" type="number" step="any" required value="-5.0892"></label>
-          <label for="lng">Longitude <span aria-hidden="true">*</span><input id="lng" name="lng" type="number" step="any" required value="-42.8016"></label>
-        </div>
-        <button class="primary-button submit-button" type="submit">Publicar evento <span aria-hidden="true">↗</span></button>
-        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
-      </form>
-    </section>
-
+    <section class="shell final-cta" aria-labelledby="cta-title"><div><p class="eyebrow rose">SUA VEZ NO SOM</p><h2 id="cta-title">Tem uma festa saindo do papel?</h2><p>Organize os detalhes e publique a página do seu próximo evento.</p></div><a class="primary-button" href="criar-evento.html">Publicar minha festa</a></section>
     <section class="subscribe-band" aria-labelledby="subscribe-heading">
       <div><p class="eyebrow">FIQUE POR DENTRO</p><h2 id="subscribe-heading">Novidades que aproximam.</h2><p>Cadastre seu e-mail para demonstrar o fluxo de inscrição em notificações.</p></div>
-      <form id="subscribe-form" class="subscribe-form"><label for="subscriber-email" class="sr-only">Seu e-mail</label><input id="subscriber-email" type="email" required autocomplete="email" placeholder="Seu melhor e-mail"><button type="submit">Quero receber <span aria-hidden="true">→</span></button><p id="subscribe-status" role="status" aria-live="polite"></p></form>
+      <form id="subscribe-form" class="subscribe-form" aria-labelledby="subscribe-heading" aria-describedby="subscribe-error"><label for="subscriber-email" >Seu e-mail</label><input id="subscriber-email" type="email" required autocomplete="email" placeholder="voce@exemplo.com" aria-describedby="subscribe-status subscribe-error"><button type="submit">Quero receber</button><p id="subscribe-status" role="status" aria-live="polite" aria-atomic="true"></p><p id="subscribe-error" class="error-message" role="alert" aria-live="assertive" aria-atomic="true"></p></form>
     </section>
   </main>
-  <footer><a class="brand footer-brand" href="/">✳ conecta<span>eventos</span></a><p>Feito para aproximar pessoas e ideias.</p><p>© <span id="year"></span> Conecta Eventos · Projeto inicial</p></footer>
-  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-signature"><a class="brand footer-brand" href="index.html">Pista <span class="mint">&amp;</span> Fita</a><span>© <span id="year"></span></span></div>
+      <nav aria-label="Navegação do rodapé"><a href="sobre.html">Sobre</a><a href="index.html#como-funciona">Como funciona</a><a href="eventos.html">Festas</a><a class="rose" href="criar-evento.html">Cadastrar evento</a></nav>
+    </div>
+  </footer>
+  <div id="toast" class="toast" aria-hidden="true"></div>
 </body>
 </html>

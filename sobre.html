@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151314">
+  <meta name="description" content="Conheça a proposta do Pista &amp; Fita e saiba como explorar e divulgar eventos.">
+  <title>Sobre o projeto — Pista &amp; Fita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Pista e Fita, página inicial"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/></svg></span><span>Pista <span class="mint">&amp;</span> Fita</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html" aria-current="page">Sobre</a>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="eventos.html">Festas na pista</a>
+      </nav>
+      <a class="header-cta" href="criar-evento.html">Criar festa</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-intro about-hero" aria-labelledby="about-title">
+      <div class="about-story">
+      <p class="eyebrow">POR QUE EXISTIR</p><h1 id="about-title">Uma carta de amor<br><span class="gold">ao lado B</span> da noite.</h1>
+      <p>O Pista &amp; Fita é a interface do projeto acadêmico EventSync: uma iniciativa para aproximar quem organiza eventos de quem procura novas experiências.</p>
+      </div>
+      <div class="taped-photo"><img src="assets/party-room.png" alt="Salão com discos de vinil na parede, palco e iluminação quente" width="1254" height="1254"><span class="photo-stamp">Feito para<br>reunir</span></div>
+    </section>
+    <section class="content-section" aria-labelledby="purpose-title">
+      <div class="section-heading"><div><p class="eyebrow">NOSSA PROPOSTA</p><h2 id="purpose-title">Uma agenda para a comunidade.</h2></div></div>
+      <div class="path-grid">
+        <article class="info-card"><h3>Encontrar</h3><p>Reunir cultura, música, educação, esportes e outras iniciativas em uma agenda fácil de consultar.</p></article>
+        <article class="info-card"><h3>Divulgar</h3><p>Dar espaço a organizadores para apresentar seus eventos, com data, descrição e localização.</p></article>
+        <article class="info-card"><h3>Aproximar</h3><p>Facilitar a descoberta de encontros por interesses e lugares, com uma experiência acessível em diferentes telas.</p></article>
+      </div>
+    </section>
+    <section class="reading-section" aria-labelledby="faq-title">
+      <p class="eyebrow">ANTES DO PRÓXIMO ENCONTRO</p><h2 id="faq-title">Dúvidas frequentes</h2>
+      <details open><summary>Como encontro um evento?</summary><p>Acesse <a href="eventos.html">Explorar eventos</a>, busque por nome ou local e filtre por categoria. Abra “Ver detalhes” para consultar as informações completas.</p></details>
+      <details><summary>O que preciso informar para divulgar?</summary><p>Na página <a href="criar-evento.html">Organizar evento</a>, informe nome, data e horário e localização. Uma boa descrição e o endereço ajudam as pessoas a planejar a visita.</p></details>
+      <details><summary>Posso confirmar presença ou comprar ingressos?</summary><p>Esta versão oferece consulta e cadastro de eventos. Confirmação de presença e venda de ingressos ainda não estão disponíveis. Consulte as orientações divulgadas na descrição de cada evento.</p></details>
+      <details><summary>Como funcionam os eventos privados?</summary><p>O formulário permite indicar a visibilidade privada, mas esta versão ainda não possui autenticação nem uma área de acesso restrito para convidados. Não use o cadastro para compartilhar informações confidenciais.</p></details>
+      <details><summary>Vou receber notificações por e-mail?</summary><p>O formulário da página inicial demonstra o cadastro de interesse em novidades. O envio de e-mails depende de uma integração de entrega que ainda não faz parte desta versão.</p></details>
+      <div class="about-cta"><h2>Vamos criar o próximo encontro?</h2><p>Compartilhe sua ideia com a comunidade.</p><a class="primary-button" href="criar-evento.html">Criar evento</a></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-signature"><a class="brand footer-brand" href="index.html">Pista <span class="mint">&amp;</span> Fita</a><span>© <span id="year"></span></span></div>
+      <nav aria-label="Navegação do rodapé"><a href="sobre.html">Sobre</a><a href="index.html#como-funciona">Como funciona</a><a href="eventos.html">Festas</a><a class="rose" href="criar-evento.html">Cadastrar evento</a></nav>
+    </div>
+  </footer>
+  <div id="toast" class="toast" aria-hidden="true"></div>
+</body>
+</html>

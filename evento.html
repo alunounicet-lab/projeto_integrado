@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151314">
+  <meta name="description" content="Consulte a programação, a data e a localização de um evento.">
+  <title>Detalhes do evento — Pista &amp; Fita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Pista e Fita, página inicial"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/></svg></span><span>Pista <span class="mint">&amp;</span> Fita</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="eventos.html">Festas na pista</a>
+      </nav>
+      <a class="header-cta" href="criar-evento.html">Criar festa</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="detail-section" aria-labelledby="detail-title">
+      <nav class="breadcrumbs" aria-label="Caminho da página"><a href="index.html">Início</a><span aria-hidden="true">/</span><a href="eventos.html">Explorar eventos</a><span aria-hidden="true">/</span><span aria-current="page">Detalhes</span></nav>
+      <p id="detail-status" role="status" aria-live="polite" aria-atomic="true">Carregando evento…</p>
+      <div id="event-detail" aria-busy="true"><h1 id="detail-title">Detalhes do evento</h1></div>
+      <a class="text-link back-link" href="eventos.html">Voltar para a agenda</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-signature"><a class="brand footer-brand" href="index.html">Pista <span class="mint">&amp;</span> Fita</a><span>© <span id="year"></span></span></div>
+      <nav aria-label="Navegação do rodapé"><a href="sobre.html">Sobre</a><a href="index.html#como-funciona">Como funciona</a><a href="eventos.html">Festas</a><a class="rose" href="criar-evento.html">Cadastrar evento</a></nav>
+    </div>
+  </footer>
+  <div id="toast" class="toast" aria-hidden="true"></div>
+</body>
+</html>
