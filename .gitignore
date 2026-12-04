@@ -1,0 +1,49 @@
+# Referência visual local
+/design.html
+
+# Configurações e credenciais locais
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Dependências e ambientes virtuais
+node_modules/
+.venv/
+venv/
+
+# Caches do Python e ferramentas de análise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Artefatos gerados e relatórios de cobertura
+/dist/
+/build/
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# Configurações pessoais de editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
