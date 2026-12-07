@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#151314">
-  <meta name="description" content="Divulgue seu evento com descrição, data, categoria e localização.">
+  <meta name="description" content="Crie seu evento com nome, data, categoria e local.">
   <title>Criar evento — Pista &amp; Fita</title>
   <link rel="preconnect" href="https://unpkg.com">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="event-catalog.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -31,28 +32,30 @@
   </header>
   <main id="main" tabindex="-1">
     <section class="create-section" id="criar" aria-labelledby="create-heading">
-      <div class="create-intro"><p class="eyebrow">SUA VEZ NO SOM</p><h1 id="create-heading">Sua festa começa<br><span class="rose">aqui.</span></h1><p>Preencha os detalhes, escolha um local no mapa e compartilhe com sua comunidade.</p><div class="create-note"><span aria-hidden="true">✳</span><p><strong>Feito para reunir.</strong><br>Organize os detalhes para que as pessoas certas encontrem seu evento.</p></div></div>
+      <div class="create-intro"><p class="eyebrow">SUA VEZ NO SOM</p><h1 id="create-heading">Sua festa começa<br><span class="rose">aqui.</span></h1><p>Comece com nome, data, categoria e local. As informações complementares são opcionais.</p><div class="create-note"><span aria-hidden="true">✳</span><p><strong>Feito para reunir.</strong><br>Seu evento será público. Informe o essencial para colocá-lo na agenda.</p></div></div>
       <form id="event-form" class="event-form" aria-labelledby="form-heading" aria-describedby="required-note form-error">
-        <div class="form-title"><h2 id="form-heading">Monte sua festa</h2><p id="required-note">Os campos obrigatórios estão marcados com um asterisco (*).</p></div>
-        <label for="title">Nome do evento <span aria-hidden="true">*</span><input id="title" name="title" required minlength="3" maxlength="120" placeholder="Ex.: Festival de música local"></label>
-        <label for="description">Descrição<textarea id="description" name="description" rows="3" maxlength="2000" placeholder="Conte o que as pessoas vão encontrar…"></textarea></label>
+        <div class="form-title"><h2 id="form-heading">Comece pelo essencial</h2><p id="required-note">Os quatro campos abaixo são obrigatórios. As informações adicionais são opcionais.</p></div>
+        <label for="title">Nome do evento<input id="title" name="title" required minlength="3" maxlength="120" placeholder="Ex.: Festival de música local"></label>
         <div class="form-row">
-          <label for="date">Data e horário <span aria-hidden="true">*</span><input id="date" name="date" type="datetime-local" required></label>
-          <label for="category">Categoria<select id="category" name="category"><option>Cultura</option><option>Música</option><option>Educação</option><option>Comunidade</option><option>Esportes</option><option>Negócios</option><option>Geral</option></select></label>
+          <label for="date">Data e horário<input id="date" name="date" type="datetime-local" required></label>
+          <label for="category">Categoria<select id="category" name="category" required><option value="" selected disabled>Selecione</option><option>Cultura</option><option>Música</option><option>Educação</option><option>Comunidade</option><option>Esportes</option><option>Negócios</option><option>Geral</option></select></label>
         </div>
-        <div class="form-row">
-          <label for="visibility">Visibilidade<select id="visibility" name="visibility" aria-describedby="visibility-help"><option value="public">Público</option><option value="private">Privado (MVP)</option></select></label>
-          <label for="organizerEmail">E-mail do organizador<input id="organizerEmail" name="organizerEmail" type="email" autocomplete="email" placeholder="voce@exemplo.com"></label>
-        </div>
-        <p id="visibility-help" class="field-help">Eventos públicos aparecem na agenda. Esta versão ainda não possui área de acesso restrito para eventos privados.</p>
-        <label for="venue">Nome do local<input id="venue" name="venue" maxlength="120" placeholder="Ex.: Centro cultural"></label>
-        <label for="address">Endereço ou referência<input id="address" name="address" maxlength="240" placeholder="Ex.: Rua das Flores, 120, Centro"></label>
-        <div class="location-instructions" id="location-help"><span aria-hidden="true">⌖</span><p><strong>Marque o local do evento</strong><br>Clique no mapa ou preencha latitude e longitude nos campos abaixo usando o teclado. Ao sair de um campo, o marcador será atualizado.</p></div>
-        <div id="pick-map" role="region" aria-describedby="location-help" aria-label="Mapa para selecionar a localização do evento"></div>
-        <div class="form-row coordinate-row">
-          <label for="lat">Latitude <span aria-hidden="true">*</span><input id="lat" name="lat" aria-describedby="location-help" type="number" step="any" min="-90" max="90" required value="-5.0892"></label>
-          <label for="lng">Longitude <span aria-hidden="true">*</span><input id="lng" name="lng" aria-describedby="location-help" type="number" step="any" min="-180" max="180" required value="-42.8016"></label>
-        </div>
+        <label for="venue">Local ou endereço<input id="venue" name="venue" required maxlength="240" placeholder="Ex.: Centro cultural, Teresina"></label>
+        <details class="event-extras" id="event-extras">
+          <summary>Adicionar detalhes <span class="optional-label">(opcional)</span></summary>
+          <div class="event-extras-content">
+            <label for="description">Descrição<textarea id="description" name="description" rows="3" maxlength="2000" placeholder="Conte o que as pessoas vão encontrar…"></textarea></label>
+            <label for="organizerEmail">E-mail do organizador<input id="organizerEmail" name="organizerEmail" type="email" autocomplete="email" placeholder="voce@exemplo.com"></label>
+            <label for="address">Endereço completo ou referência<input id="address" name="address" maxlength="240" placeholder="Ex.: Rua das Flores, 120, Centro"></label>
+            <div class="location-instructions" id="location-help"><span aria-hidden="true">⌖</span><p><strong>Adicionar localização no mapa</strong><br>Escolha um ponto ou informe latitude e longitude pelo teclado. Sem um ponto definido, o evento exibe apenas o local informado.</p></div>
+            <div class="map-options"><label for="pick-map-theme">Tema do mapa</label><select id="pick-map-theme"><option value="dark">Escuro</option><option value="light">Claro</option></select></div>
+            <div id="pick-map" class="map-theme-dark" role="region" aria-describedby="location-help" aria-label="Mapa opcional para selecionar a localização do evento"></div>
+            <div class="form-row coordinate-row">
+              <label for="lat">Latitude<input id="lat" name="lat" aria-describedby="location-help" type="number" step="any" min="-90" max="90" placeholder="Ex.: -5.0892"></label>
+              <label for="lng">Longitude<input id="lng" name="lng" aria-describedby="location-help" type="number" step="any" min="-180" max="180" placeholder="Ex.: -42.8016"></label>
+            </div>
+          </div>
+        </details>
         <button class="primary-button submit-button" type="submit">Publicar evento</button>
         <p id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
         <p id="form-error" class="error-message" role="alert" aria-live="assertive" aria-atomic="true"></p>

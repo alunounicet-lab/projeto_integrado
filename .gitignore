@@ -1,6 +1,17 @@
 # Referência visual local
 /design.html
 
+# Materiais auxiliares de desenvolvimento
+/docs/
+/tests/
+
+# Instruções e documentação auxiliar; preserva o README principal e avisos legais
+*.md
+!/README.md
+!LICENSE.md
+!COPYING.md
+!NOTICE.md
+
 # Configurações e credenciais locais
 /.aws/
 /.codex/

@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script defer src="event-catalog.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -35,15 +36,19 @@
         <div><p class="eyebrow">NA PISTA AGORA</p><h1 id="events-heading" tabindex="-1">Festas na pista.</h1><p class="section-subtitle">Encontre seu ritmo. Escolha seu próximo encontro.</p></div>
         <span class="result-count" id="result-count" role="status" aria-live="polite" aria-atomic="true">Carregando eventos…</span>
       </div>
+      <p id="catalog-status" class="catalog-status" role="status" aria-live="polite" aria-atomic="true"></p>
       <div class="toolbar">
         <label class="search-box" for="search"><span aria-hidden="true">⌕</span><span class="sr-only">Buscar eventos</span><input id="search" type="search" placeholder="Buscar por evento, local ou categoria"></label>
         <label class="filter-label" for="category-filter">Categoria</label>
         <select id="category-filter"><option value="">Todas as categorias</option></select>
+        <a class="text-link" href="#map-heading">Explorar no mapa</a>
       </div>
       <div id="event-list" class="event-grid" aria-busy="true"><p class="muted">Carregando eventos…</p></div>
       <div class="map-panel">
-        <div class="map-heading"><div><p class="eyebrow">EXPLORE NO MAPA</p><h2 id="map-heading">Eventos pelo mapa</h2></div><p>Selecione um marcador para ver detalhes. As mesmas informações estão disponíveis na lista de eventos acima.</p></div>
-        <div id="map" role="region" aria-labelledby="map-heading"></div>
+        <div class="map-heading"><div><p class="eyebrow">EXPLORE NO MAPA</p><h2 id="map-heading" tabindex="-1">Eventos pelo mapa</h2></div><p>Passe o cursor ou use Tab para abrir o balão de um evento. Clique ou pressione Enter/Espaço nos grupos numerados para aproximar. Esc fecha o balão. A lista acima oferece as mesmas informações.</p></div>
+        <div class="map-options"><label for="map-theme">Tema do mapa</label><select id="map-theme"><option value="dark">Escuro</option><option value="light">Claro</option></select></div>
+        <div id="map-legend" class="map-legend" role="list" aria-label="Legenda das categorias"></div>
+        <div id="map" class="map-theme-dark" role="region" aria-labelledby="map-heading"></div>
         <p class="map-credit">Mapa © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap<span class="sr-only"> (abre em nova aba)</span></a> · Mapas por Leaflet</p>
       </div>
     </section>
